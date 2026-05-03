@@ -1,0 +1,130 @@
+/*Design*/
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.topo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height:95px;
+  background-color: #dd5a03;
+  color: white;
+
+   display: flex;
+  align-items: center;
+
+  padding: 0 20px
+
+  
+}
+.faixaCaminho {
+  margin-top: 90px; /* altura do topo */
+  width: 100%;
+  height: 110px;
+  background: #be3d38;
+  position: relative;
+  overflow: hidden;
+}
+
+.gif {
+  position: absolute;
+  top: 55%;
+  transform: translateY(-50%);
+  height: 200px;
+
+  animation: andar 30s linear infinite;
+}
+
+.conteudo {
+  margin-top: 70px;
+  padding: 20px;
+}
+
+.logo {
+  
+  height: 140px;
+  margin-top: 10px;
+  margin-left: 10px;
+  transform: 0.3s;
+  
+}
+.logo:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 4px 10px rgba(7, 7, 7, 0.4));
+}
+.Reta{
+    display:flex ;
+    gap: 200px;
+    margin-left: 15%;
+}
+.LifePetbox{
+    margin-top: 140px;
+    width: 510px;
+    height: 700px;
+    background:
+    url("imagens/LifePet.jpg");
+        background-size: cover;       /* preenche tudo */
+        background-position: center;  /* centraliza */
+        background-repeat: no-repeat; /* não repete */
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    transform:3s;
+}
+.LifePetbox:hover{
+    transform: scale(1.2);
+    border-radius: 30px;
+    filter: drop-shadow(0 4px 10px rgba(7, 7, 7, 0.4));
+}
+.VetPetbox{
+    margin-top: 140px;
+    width: 510px;
+    height: 700px;
+    background:
+    url("imagens/Veterinario.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    transform:0.3s;
+}
+.VetPetbox:hover{
+    transform: scale(1.2);
+    border-radius: 30px;
+    filter: drop-shadow(0 4px 10px rgba(7, 7, 7, 0.4));
+}
+.PetShopbox{
+    margin-top: 140px;
+    width: 510px;
+    height: 700px;
+    background:
+    url("imagens/PetShop.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    transform:3s;
+}
+.PetShopbox:hover{
+    transform: scale(1.2);
+    border-radius: 30px;
+    filter: drop-shadow(0 4px 10px rgba(7, 7, 7, 0.4));
+}
+/*Design*/
+
+/*Animation*/
+@keyframes andar {
+  0% {
+    right: -50px; /* começa fora da tela */
+  }
+  100% {
+    right: 100%; /* vai até o final */
+  }
+}
